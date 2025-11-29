@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background: linear-gradient(to right bottom, #ffa585, #45c5d8);
+}
+
+.container {
+    border: 1px solid white;
+    padding: 28px 32px;
+    border-radius: 5px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-block: 8px;
+}
+
+.passbox {
+    width: 300px;
+    padding: 10px;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    margin-block: 8px;
+    background-color: white;
+    color: black;
+}
+
+.row {
+    display: flex;
+    margin-block: 8px;
+}
+
+.row p,
+.row label {
+    flex-basis: 100%;
+    font-size: 18px;
+}
+
+.row input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
+
+#gnbtn {
+    outline: none;
+    border: none;
+    color: white;
+    margin-block: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: rgb(32, 32, 110);
+    font-weight: 700;
+    padding: 12px 24px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#gnbtn:hover {
+    background-color: rgb(28, 28, 199);
+}
+.passbox:hover {
+    box-shadow: 0 0 8px rgba(255,255,255,0.6);
+    transition: 0.3s ease;
+}
+
+.row label:hover {
+    color: #ffe6d5;
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
+
+#gnbtn:hover {
+    background-color: rgb(28, 28, 199);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
